@@ -25,3 +25,16 @@ build/
 # Misc
 .env
 .env.local
+
+# Documentation files (not needed on live site)
+README.md
+START_HERE.md
+DEPLOYMENT.md
+CUSTOMIZATION.md
+SUMMARY.md
+CHECKLIST.md
+QUICK_REFERENCE.md
+VISUAL_GUIDE.md
+ACTION_GUIDE.md
+CHANGES_MADE.md
+myfiles/HOW_TO_ADD_FILES.md
